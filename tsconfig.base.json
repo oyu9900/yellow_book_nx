@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@yellow_book/config": ["libs/config/src/index.ts"],
+      "@yellow_book/contract": ["libs/contract/src/index.ts"]
+    },
+    "jsx": "react-jsx"    
+  },
+  "include": ["apps", "libs"]
+}

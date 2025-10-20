@@ -1,0 +1,18 @@
+{
+  "name": "web",
+  "sourceRoot": "apps/web",
+  "targets": {
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "next dev apps/web -p 3000"
+      }
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "next build apps/web"
+      }
+    }
+  }
+}

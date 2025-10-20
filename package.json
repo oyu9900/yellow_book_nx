@@ -1,0 +1,40 @@
+{
+  "name": "yellow_book_nx",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nx run-many -t serve --parallel",
+    "dev:api": "nx run api:serve",
+    "dev:web": "nx run web:serve",
+    "build": "nx run-many -t build",
+    "db:generate": "prisma generate --schema=prisma/schema.prisma",
+    "db:migrate": "prisma migrate dev --schema=prisma/schema.prisma --name init",
+    "db:deploy": "prisma migrate deploy --schema=prisma/schema.prisma",
+    "db:studio": "prisma studio",
+    "lint": "echo 'skip'",
+    "format": "echo 'skip'"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.17.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "next": "14.2.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@nx/devkit": "^20.1.0",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.30",
+    "@types/react": "19.2.2",
+    "autoprefixer": "^10.4.20",
+    "nx": "^20.1.0",
+    "postcss": "^8.4.31",
+    "prisma": "^6.17.1",
+    "tailwindcss": "^3.4.13",
+    "tsx": "^4.19.1",
+    "typescript": "^5.9.3"
+  }
+}

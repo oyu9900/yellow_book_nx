@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "npmScope": "yellow_book",
+  "affected": {
+    "defaultBase": "main"
+  },
+  "targetDefaults": {},
+  "plugins": []
+}

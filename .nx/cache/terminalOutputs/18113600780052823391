@@ -1,0 +1,16 @@
+[2m> [22mnext dev apps/web -p 3000
+
+  [1m[38;2;173;127;168m▲ Next.js 14.2.5[39m[22m
+  - Local:        http://localhost:3000
+
+ [32m[1m✓[22m[39m Starting...
+ [32m[1m✓[22m[39m Ready in 1620ms
+ [37m[1m○[22m[39m Compiling / ...
+
+[1m[33mwarn[39m[22m - The `content` option in your Tailwind CSS configuration is missing or empty.
+[1m[33mwarn[39m[22m - Configure your content sources or your generated CSS will be missing styles.
+[1m[33mwarn[39m[22m - https://tailwindcss.com/docs/content-configuration
+ [32m[1m✓[22m[39m Compiled / in 1565ms (458 modules)
+ GET / [32m200[39m in 1676ms
+ GET / [32m200[39m in 37ms
+^C[?25h

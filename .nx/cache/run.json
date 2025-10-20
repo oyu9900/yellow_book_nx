@@ -1,0 +1,21 @@
+{
+  "run": {
+    "command": "nx serve web",
+    "startTime": "2025-10-20T17:08:50.908Z",
+    "endTime": "2025-10-20T17:15:37.604Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "web:serve",
+      "target": "serve",
+      "projectName": "web",
+      "hash": "7005030522804282212",
+      "startTime": "2025-10-20T17:08:50.974Z",
+      "endTime": "2025-10-20T17:15:37.601Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    }
+  ]
+}

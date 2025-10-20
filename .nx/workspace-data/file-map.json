@@ -1,0 +1,419 @@
+{
+  "version": "6.0",
+  "nxVersion": "20.8.2",
+  "pathMappings": {
+    "@yellow_book/config": [
+      "libs/config/src/index.ts"
+    ],
+    "@yellow_book/contract": [
+      "libs/contract/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".git/index.lock",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": ".git/hooks/commit-msg.sample",
+        "hash": "11930680668000581900"
+      },
+      {
+        "file": ".git/HEAD",
+        "hash": "6460185820263248482"
+      },
+      {
+        "file": ".git/hooks/pre-push.sample",
+        "hash": "3666369642558647280"
+      },
+      {
+        "file": ".nx/workspace-data/DCD73D7A-7709-5CDF-B0A3-BBA2BDA59395.db-shm",
+        "hash": "1286675788209130819"
+      },
+      {
+        "file": ".nx/cache/terminalOutputs/7005030522804282212",
+        "hash": "12579250844481448103"
+      },
+      {
+        "file": ".env",
+        "hash": "6279878121473470670"
+      },
+      {
+        "file": "package.json",
+        "hash": "2389588626701763007"
+      },
+      {
+        "file": "nx.json",
+        "hash": "730933452210163578"
+      },
+      {
+        "file": "prisma/migrations/migration_lock.toml",
+        "hash": "17507861707484682820"
+      },
+      {
+        "file": ".git/hooks/push-to-checkout.sample",
+        "hash": "5194610557431485830"
+      },
+      {
+        "file": ".git/hooks/prepare-commit-msg.sample",
+        "hash": "4009645067798984574"
+      },
+      {
+        "file": ".git/description",
+        "hash": "6589616779641096119"
+      },
+      {
+        "file": ".git/hooks/pre-merge-commit.sample",
+        "hash": "5691533144974613569"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json",
+        "hash": "6006503982703202958"
+      },
+      {
+        "file": ".nx/workspace-data/source-maps.json",
+        "hash": "8760981044227786674"
+      },
+      {
+        "file": ".git/hooks/pre-rebase.sample",
+        "hash": "15784748353859782246"
+      },
+      {
+        "file": "README.md",
+        "hash": "18398349786141841648"
+      },
+      {
+        "file": ".git/config",
+        "hash": "14656440403329541874"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "16912522487993262279"
+      },
+      {
+        "file": "prisma/seed.ts",
+        "hash": "14114478400934349040"
+      },
+      {
+        "file": ".env.example",
+        "hash": "6279878121473470670"
+      },
+      {
+        "file": ".nx/workspace-data/d/server-process.json",
+        "hash": "18438976258954184160"
+      },
+      {
+        "file": "prisma/migrations/20251020081152_init/migration.sql",
+        "hash": "4008639083585131459"
+      },
+      {
+        "file": ".git/hooks/fsmonitor-watchman.sample",
+        "hash": "5519580754951798083"
+      },
+      {
+        "file": ".git/hooks/post-update.sample",
+        "hash": "16498975149454253769"
+      },
+      {
+        "file": ".nx/cache/run.json",
+        "hash": "13509404471984682248"
+      },
+      {
+        "file": ".git/hooks/pre-commit.sample",
+        "hash": "10258126878297473471"
+      },
+      {
+        "file": "ecosystem.config.cjs",
+        "hash": "17630040160432691001"
+      },
+      {
+        "file": ".nx/workspace-data/DCD73D7A-7709-5CDF-B0A3-BBA2BDA59395.db-wal",
+        "hash": "7113537313108950055"
+      },
+      {
+        "file": "prisma/dev.db",
+        "hash": "8792789204339785264"
+      },
+      {
+        "file": ".git/info/exclude",
+        "hash": "2084763735014985388"
+      },
+      {
+        "file": ".git/hooks/applypatch-msg.sample",
+        "hash": "3740124940738663445"
+      },
+      {
+        "file": ".git/hooks/pre-applypatch.sample",
+        "hash": "1595391782482835178"
+      },
+      {
+        "file": ".git/hooks/update.sample",
+        "hash": "14696759095365231402"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "7544118104620609732"
+      },
+      {
+        "file": "prisma/schema.prisma",
+        "hash": "6525723036596768109"
+      },
+      {
+        "file": ".nx/workspace-data/nx_files.nxt",
+        "hash": "11747354332208867203"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "10977295082840817176"
+      },
+      {
+        "file": ".git/hooks/pre-receive.sample",
+        "hash": "8999430056057037490"
+      },
+      {
+        "file": "tsconfig.json",
+        "hash": "14836346434716920523"
+      },
+      {
+        "file": ".nx/workspace-data/file-map.json",
+        "hash": "12347913386635799911"
+      }
+    ],
+    "projectFileMap": {
+      "config": [
+        {
+          "file": "libs/config/project.json",
+          "hash": "13148185930072917156"
+        },
+        {
+          "file": "libs/config/src/index.ts",
+          "hash": "4030277928084195120"
+        }
+      ],
+      "web": [
+        {
+          "file": "apps/web/.next/app-build-manifest.json",
+          "hash": "15088666744455680857"
+        },
+        {
+          "file": "apps/web/.next/build-manifest.json",
+          "hash": "4022198718087905130"
+        },
+        {
+          "file": "apps/web/.next/cache/webpack/client-development/0.pack.gz",
+          "hash": "2660128543427827336"
+        },
+        {
+          "file": "apps/web/.next/cache/webpack/client-development/1.pack.gz",
+          "hash": "13671303868125183703"
+        },
+        {
+          "file": "apps/web/.next/cache/webpack/client-development/index.pack.gz",
+          "hash": "1382433762305934065"
+        },
+        {
+          "file": "apps/web/.next/cache/webpack/client-development/index.pack.gz.old",
+          "hash": "12610782257144196650"
+        },
+        {
+          "file": "apps/web/.next/cache/webpack/server-development/0.pack.gz",
+          "hash": "12898665974798688875"
+        },
+        {
+          "file": "apps/web/.next/cache/webpack/server-development/index.pack.gz",
+          "hash": "10123505875126517245"
+        },
+        {
+          "file": "apps/web/.next/cache/webpack/server-development/index.pack.gz.old",
+          "hash": "17217185049468983937"
+        },
+        {
+          "file": "apps/web/.next/package.json",
+          "hash": "11338307439248427064"
+        },
+        {
+          "file": "apps/web/.next/react-loadable-manifest.json",
+          "hash": "1389868326933519382"
+        },
+        {
+          "file": "apps/web/.next/server/app-paths-manifest.json",
+          "hash": "6045270427439857966"
+        },
+        {
+          "file": "apps/web/.next/server/app/page.js",
+          "hash": "1783016957982183626"
+        },
+        {
+          "file": "apps/web/.next/server/app/page_client-reference-manifest.js",
+          "hash": "16254485720428119829"
+        },
+        {
+          "file": "apps/web/.next/server/interception-route-rewrite-manifest.js",
+          "hash": "10484309360224763022"
+        },
+        {
+          "file": "apps/web/.next/server/middleware-build-manifest.js",
+          "hash": "12578018668904100291"
+        },
+        {
+          "file": "apps/web/.next/server/middleware-manifest.json",
+          "hash": "9889576824779923310"
+        },
+        {
+          "file": "apps/web/.next/server/middleware-react-loadable-manifest.js",
+          "hash": "9185069726031651908"
+        },
+        {
+          "file": "apps/web/.next/server/next-font-manifest.js",
+          "hash": "16541577805185552134"
+        },
+        {
+          "file": "apps/web/.next/server/next-font-manifest.json",
+          "hash": "11891788324563068681"
+        },
+        {
+          "file": "apps/web/.next/server/pages-manifest.json",
+          "hash": "1389868326933519382"
+        },
+        {
+          "file": "apps/web/.next/server/server-reference-manifest.js",
+          "hash": "4327266558102337444"
+        },
+        {
+          "file": "apps/web/.next/server/server-reference-manifest.json",
+          "hash": "2035776658495279326"
+        },
+        {
+          "file": "apps/web/.next/server/vendor-chunks/@swc.js",
+          "hash": "4099468875801018577"
+        },
+        {
+          "file": "apps/web/.next/server/vendor-chunks/next.js",
+          "hash": "2794884772963371376"
+        },
+        {
+          "file": "apps/web/.next/server/webpack-runtime.js",
+          "hash": "13028600817014070576"
+        },
+        {
+          "file": "apps/web/.next/static/chunks/app-pages-internals.js",
+          "hash": "290720444341194082"
+        },
+        {
+          "file": "apps/web/.next/static/chunks/app/layout.js",
+          "hash": "17856647783383629142"
+        },
+        {
+          "file": "apps/web/.next/static/chunks/app/page.js",
+          "hash": "3885173732953693753"
+        },
+        {
+          "file": "apps/web/.next/static/chunks/main-app.js",
+          "hash": "14015490217261750747"
+        },
+        {
+          "file": "apps/web/.next/static/chunks/webpack.js",
+          "hash": "4020006003896828516"
+        },
+        {
+          "file": "apps/web/.next/static/css/app/layout.css",
+          "hash": "1464006450616978992"
+        },
+        {
+          "file": "apps/web/.next/static/development/_buildManifest.js",
+          "hash": "15678672880040024319"
+        },
+        {
+          "file": "apps/web/.next/static/development/_ssgManifest.js",
+          "hash": "17018243955171961484"
+        },
+        {
+          "file": "apps/web/.next/static/webpack/633457081244afec._.hot-update.json",
+          "hash": "10481436618516908015"
+        },
+        {
+          "file": "apps/web/.next/trace",
+          "hash": "18086863031385985252"
+        },
+        {
+          "file": "apps/web/.next/types/app/layout.ts",
+          "hash": "162340703126438480"
+        },
+        {
+          "file": "apps/web/.next/types/app/page.ts",
+          "hash": "12105386271916329975"
+        },
+        {
+          "file": "apps/web/.next/types/package.json",
+          "hash": "6094546126370684104"
+        },
+        {
+          "file": "apps/web/app/admin/page.tsx",
+          "hash": "580228853096243028"
+        },
+        {
+          "file": "apps/web/app/globals.css",
+          "hash": "2866083945719690482"
+        },
+        {
+          "file": "apps/web/app/layout.tsx",
+          "hash": "8788294653043071524"
+        },
+        {
+          "file": "apps/web/app/page.tsx",
+          "hash": "7449340753531015433"
+        },
+        {
+          "file": "apps/web/next-env.d.ts",
+          "hash": "5909181270615354023"
+        },
+        {
+          "file": "apps/web/next.config.js",
+          "hash": "14248966264790549987"
+        },
+        {
+          "file": "apps/web/postcss.config.js",
+          "hash": "8055263870272897227"
+        },
+        {
+          "file": "apps/web/project.json",
+          "hash": "12448600598353431108"
+        },
+        {
+          "file": "apps/web/tailwind.config.ts",
+          "hash": "10207697220882094285"
+        },
+        {
+          "file": "apps/web/tsconfig.json",
+          "hash": "10614570213995228782"
+        }
+      ],
+      "api": [
+        {
+          "file": "apps/api/project.json",
+          "hash": "17437798969723974257"
+        },
+        {
+          "file": "apps/api/src/index.ts",
+          "hash": "13905812476268374174"
+        }
+      ],
+      "contract": [
+        {
+          "file": "libs/contract/project.json",
+          "hash": "10868323809946729157"
+        },
+        {
+          "file": "libs/contract/src/index.ts",
+          "hash": "10250140636771176027"
+        },
+        {
+          "file": "libs/contract/src/schemas.ts",
+          "hash": "10761023162573205121"
+        }
+      ]
+    }
+  }
+}
