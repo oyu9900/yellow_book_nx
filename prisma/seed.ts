@@ -29,7 +29,7 @@ async function main() {
     data: { rating: 5, comment: 'Сайн үйлчилгээ', userId: u.id, orgId: org.id }
   });
 
-  console.log('✅ Seed done');
+  console.log(' Seed done');
 }
 
 main().finally(() => prisma.$disconnect());
